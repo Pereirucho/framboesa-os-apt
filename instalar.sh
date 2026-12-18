@@ -46,13 +46,12 @@ fi
 echo "== Baixando a Framboesa OS"
 sudo apt-get install -y framboesa-os belisco
 if [ -f /etc/fos-release ]; then
-  echo "Este computador ja tem a Framboesa OS. Aplicando a versao do repositorio..."
-  sudo systemctl start fos-atualizar.service
-  echo "Pronto."
+  echo "Este computador ja tem a Framboesa OS e agora recebe as atualizacoes por aqui."
+  echo "A versao nova e aplicada sozinha, em segundo plano, nos proximos minutos."
+  sudo systemctl start --no-block fos-atualizar.service
   exit 0
 fi
-echo "== Instalando a Framboesa OS (leva de 20 a 40 minutos; nao desligue o computador)"
-sudo bash /usr/lib/fos/fos-install.sh </dev/tty
-echo
-echo "Terminou. Reinicie o computador para ver a Framboesa OS."
-echo "As versoes novas chegam sozinhas pela Central de Atualizacoes."
+[ -n "$DISPLAY" ] || { echo "Rode este comando no Terminal da area de trabalho (nao por SSH)."; exit 1; }
+echo "== Abrindo o instalador da Framboesa OS (as perguntas aparecem em janelas)"
+echo "   A instalacao leva de 20 a 40 minutos. Nao desligue o computador."
+bash /usr/lib/fos/fos-install.sh
