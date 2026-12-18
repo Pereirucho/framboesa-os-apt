@@ -37,3 +37,23 @@ Description: Framboesa OS - sistema e atualizacoes
  Ao atualizar este pacote, a versao nova do sistema e aplicada em segundo
  plano, sem apagar arquivos pessoais.
 
+Package: framboesa-os
+Architecture: all
+Version: 1.46
+Priority: optional
+Section: admin
+Maintainer: Framboesa OS <atualizacoes@framboesa-os>
+Depends: bash, curl, systemd, libnotify-bin, psmisc
+Recommends: belisco
+Filename: pool/main/framboesa-os_1.46_all.deb
+Size: 8545552
+MD5sum: 78790165750ce837e5b646e793223b31
+SHA1: 5c3f031f66bc9070bdae3b8e2fa342b16ba5bef7
+SHA256: 00ced82175e8d000d2b84dd881e1b99a9cb1b597a51731af327ee83dec998549
+SHA512: 01d680af2ec6006e2c6ec44b415d16c11f007a0be163a100c287324167e140264a9ea564841cdbec9bcd4f3a9580293aaf0f8828dcc6a561ed9f3d25eba4e2d6
+Homepage: https://Pereirucho.github.io/framboesa-os-apt
+Description: Framboesa OS - sistema e atualizacoes
+ Visual, ferramentas e ajustes da Framboesa OS sobre o Linux Mint Xfce.
+ Ao atualizar este pacote, a versao nova do sistema e aplicada em segundo
+ plano, sem apagar arquivos pessoais.
+
