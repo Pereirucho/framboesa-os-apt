@@ -66,11 +66,11 @@ Maintainer: Framboesa OS <atualizacoes@framboesa-os>
 Depends: bash, curl, systemd, libnotify-bin, psmisc
 Recommends: belisco
 Filename: pool/main/framboesa-os_1.51_all.deb
-Size: 8549668
-MD5sum: 5ba12c7cca85da3ae44bea7687439927
-SHA1: d28b116390d6c1ddc46b6d376d5ea23f4ea5bb6e
-SHA256: 2951be5c39c1b13d0ac0a32b1c8df4865f91645d2b8eeae81cc9e4031cb7717f
-SHA512: 849978d8ed0ad12cea4e07697f4f6076c0a3618f6872944b6cf50a9ac1ec5b84ee6060f5a034a6c1ae99ebe4cf2d78339fc25071d8b32e226feaaba5de48e7d4
+Size: 8549210
+MD5sum: 03f81991767fd81b52b6e6c439e9a6b1
+SHA1: cbcb05b6a2dcf08ebe3e811b16b6302530f5a258
+SHA256: beb92dfa85ad39cea6fb93fc03770c96d1ba0c4307772286575de3045e5c9401
+SHA512: 12b4390d2f0fec767cf881fd79b9ce196fb96be080e1969f544003b63919075b837995b0f48f8b2ec6287c6d71dc35019672a3b37a970989d02d6bbd4d753ca1
 Homepage: https://Pereirucho.github.io/framboesa-os-apt
 Description: Framboesa OS - sistema e atualizacoes
  Visual, ferramentas e ajustes da Framboesa OS sobre o Linux Mint Xfce.

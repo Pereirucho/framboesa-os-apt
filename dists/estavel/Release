@@ -1,24 +1,24 @@
 Architectures: amd64 all
 Codename: estavel
 Components: main
-Date: Fri, 18 Dec 2026 20:01:32 +0000
+Date: Fri, 18 Dec 2026 20:29:22 +0000
 Description: Framboesa OS e Belisco
 Label: Framboesa OS
 Origin: Framboesa OS
 Suite: estavel
 MD5Sum:
- 3b7ae0fce38f8bbba59dbb26794fb0ab             1500 Release
- 2b48e6fa51189d65f44f7b65494a0947             3361 main/binary-amd64/Packages
- 647013dcaa2f5e83d83cea1463ade94f             1362 main/binary-amd64/Packages.gz
+ 24a4a25f8677e7ac7dcfd49f2efc2e3c             1500 Release
+ 0f897d91c601f8f096ab1e8d4ff7b9ec             3361 main/binary-amd64/Packages
+ c265626d8670553e713f4541928c5c73             1360 main/binary-amd64/Packages.gz
 SHA1:
- 31801bbf43efa60212839f0b4f5fd38d355587e0             1500 Release
- cd5476890d19a30e6975c524a4780a4336734bb1             3361 main/binary-amd64/Packages
- f8fae30960f1c3b61fa3069791b71cdbb090bb23             1362 main/binary-amd64/Packages.gz
+ 81b0a215923d8aea8aee239adbbfee12c469b424             1500 Release
+ c44ec75c6447a54991f6f022c750894034e29728             3361 main/binary-amd64/Packages
+ e74446cbfa8129afbb5b2b82bdb8cc20d6ab82ae             1360 main/binary-amd64/Packages.gz
 SHA256:
- bd0fb2a6252ccede79e9af7cfb401a32a958efd212c444454e797827ab7cfea1             1500 Release
- d58694080f7bf9c94dbc57151ca4c1589ba158d3b3ff2605dbd8afb939dd78f0             3361 main/binary-amd64/Packages
- d3da43df903e87533131f0b52818f0a62304b588880bcce0e993d8db78391154             1362 main/binary-amd64/Packages.gz
+ 552960286499c2cc4d9b71c27fe60c60ec4cf47848ded353b6e12abf28265ccd             1500 Release
+ b5acd4410a7e9cb6b382522edc63f422abb55baf1faf92e49ac794de23c5c359             3361 main/binary-amd64/Packages
+ 30a64e30fb769303f2b1ee14920035e326ec03722d3dd2b0a76abf9a6857601a             1360 main/binary-amd64/Packages.gz
 SHA512:
- 46bcc3fdc1f80a3056f7abccf619bd86a35fe97b09cc71288d17a99b668683660d880eb2f3ae5494634c357793f0c8e79e2039c05d7177d0f06c7109053041f9             1500 Release
- 9098ef4b29f66d5898ffcbf6f0a45d2d82b04a67fafdf33e4ae73fbc695d88ba841b6979dbbeb19c02a2904a304f655999baa335d8836e3f09fd70f9939a21f3             3361 main/binary-amd64/Packages
- e351ea1030af6dcd66af00c1ae9d883d9f1c14d37f553288cc9eaf57f8f7cbab3e95a294990f8f2b068d6f75a889ad126b390f9d166e9dea8e4dac2845295191             1362 main/binary-amd64/Packages.gz
+ 72d470bdd4784921522ac8a0467d83e812731e52e3d0781fb2e4e2f52c95aff41c82317700f6bd5cbe25d5978c28ec8309e2602bfe8775f0396e3318a9d30ab6             1500 Release
+ 0d0d1d8550bc4174bc8fbdf807e302f7517a924d769be7689aac34e3a2c1b3a59ad43f64ea259562b42a1fb0e413cdb039b064f28343c7a1b2859eac85f94df9             3361 main/binary-amd64/Packages
+ 01dfa10390379e4a961e4ba069b8c6ac5ca40125b6ddcc242e36e7dbce9001528fbb1c49a1f6e983a4f7f4dc3d64d7abc71baefede6fff1a36e4a3b306a87e4c             1360 main/binary-amd64/Packages.gz
