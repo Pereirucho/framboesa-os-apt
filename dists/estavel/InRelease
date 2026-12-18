@@ -4,40 +4,40 @@ Hash: SHA512
 Architectures: amd64 all
 Codename: estavel
 Components: main
-Date: Fri, 18 Dec 2026 02:33:32 +0000
+Date: Fri, 18 Dec 2026 02:46:41 +0000
 Description: Framboesa OS e Belisco
 Label: Framboesa OS
 Origin: Framboesa OS
 Suite: estavel
 MD5Sum:
- f474005beb3e88f6ecdf339d43fa246f             1128 Release
- b6174ce01fa88fd484cd806217cb27d0             2498 main/binary-amd64/Packages
- b6ae78d675a5805d453a48545bb43d96             1171 main/binary-amd64/Packages.gz
+ dd8222199a990e1c70ef37b3de5985ce             1500 Release
+ 1255949f9d7fd19f25b9e755b601f1f6             2498 main/binary-amd64/Packages
+ 24fcef69eed724e0b06f3c45539964f6             1169 main/binary-amd64/Packages.gz
 SHA1:
- ba830fd46335d7f4d89e35a81d4f588c9f1735a7             1128 Release
- 25d37fdc18986311e2882910c5d61bde15595e6d             2498 main/binary-amd64/Packages
- 4f162b14578e66a722bdd08c0db0b8cfb04858d6             1171 main/binary-amd64/Packages.gz
+ cc3a64899dd2f7c7563e114fd91f12606efd0a63             1500 Release
+ fe94053b29df5edfd7a5f7f4d9d48945970c0661             2498 main/binary-amd64/Packages
+ 13c492a8f6129258607f677b3f4252f08bfa2588             1169 main/binary-amd64/Packages.gz
 SHA256:
- e0f5a5f49ba6512b298c028fcbac4d4b4fdbbbae46161bb036adb27f7634c06c             1128 Release
- 1eecad14990051a39fb817dfcd831d6260f06aa4901582cb9422b3cba266755a             2498 main/binary-amd64/Packages
- 75419ed5992e7ae25d354e9d701a3fa6c1ed544dbc3da17a4cdc3ee36b6e70b0             1171 main/binary-amd64/Packages.gz
+ ebbcafa591b5e152320981b6e84014b009e12e3ba27fe30ab180ae418e363adb             1500 Release
+ bc30a18c698943ca5ec193f1b84ff074697d43d6ac7ce2165a5b6f02064fa322             2498 main/binary-amd64/Packages
+ 34a7f6d20ee051b48a83e2f9b93ee7b24b2789ddad70d7d596a998b9276eb430             1169 main/binary-amd64/Packages.gz
 SHA512:
- a87dfcab007f4c9910f361c187d5f9755cb3a16e8f413e26373e0965c2fec59a8bd349a7aeac67d91c7d3b339f06850f6ca99489873c22cdceb6fc0126c0b39d             1128 Release
- abd8ac19349ac7ed45d5d7273d452e3eda10205ac7e7e777305d6a1e142458de5a8549f7bc22dbff8f610f29f327295db65b7c055d815009589db9747d96440a             2498 main/binary-amd64/Packages
- 61216d4e5fb163b62d688d5e6c9a08b5872a2cd3cf6b42e4b837298a6559af5a79fba5874a787589a457aa6d721e8634b82cd1b6535ecd9cbe84e0174e2175cd             1171 main/binary-amd64/Packages.gz
+ c3ba5b640b80bbbe88539034d64c8f30def52150075dcec322c1f6d5b7fa057754f8cf8fbd1a048e842920f1671ee2f10aa44b1dcc4489dd7d639291459ab749             1500 Release
+ b4d0584a9c6d195331c449405e15e3f25e115c106770e0cc8b966d79a89c351cdb912e09aec60fbf03266c01a3d9b8081b53be5c38cbfc9869c06f8767142086             2498 main/binary-amd64/Packages
+ 09ab010e06952b85abb12b9d580725fe2fc26bc3265cddc4d588ff886ee45a38ec5a469a5297e20335bde1bc3bd4bddd823f09b0affc05d51867b349213c234b             1169 main/binary-amd64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEE9NqAHc9rdpsbrEtZhjWhfpyM4KYFAmskm3wACgkQhjWhfpyM
-4KaEBg//dBGZ3PD16BM0PcGs+PxwEg3qd7ki6NiQdKIp81J7WnP1I6e550Hu0xA+
-ZK1TUQoImJNdec1h7nPri5VIO3fnmP+/t5MX+Xz/tox/hvWSsZvzpqiXDJMLggzf
-5pYIXLO7UM8eELWAcZEURIBjCaa45FrsHsP6yz+O8fxCx16/f0lZoVMOyPF5V+qP
-yzVOn1wZGeiEKXq09zlmdARWOv8Kua2otexZ5C+O4UPrTL9FiyWhfA4W+JcGYV7P
-b3UXOgYugMDakLguIadbOB9kOGaS10WnFfuxXjFpc/Wp85O5eykyXxUoTaPZWE9H
-Uc8UDBfCv+t9UVUuUd+GKKeldUMLQ4R1e1OVCITa9+87DIWD2gwc2af1Kcfzys+v
-sSCxcGJBAs3JM6c7tfuXg0C8E4fktlMBwn+OGCNArdB6bgQKfSNKVJtaEbgyFiLt
-GvOG8FIdYX0gPhC8mmN0+6N2JZuVTIEPILs/vCUiBcu9Y7zzqVVM2j0ZDS4oLsAW
-3rKoL136FtQzRy3t2/Ynr5/5rVBLOcKmFUqktNQQMRlZWaQcMpRL7BmgHKJuDJM7
-Gg42TedfpEvX6oxOLgs2kpnu0XVk/5PXs0jIFpUjU9PnPDAuXyT9uSFHjV8ikaSz
-ZclIS0itsVh02ZLIuf/iFCsf+dn5C0cRwDuMBtJtsNJsOaFYe+A=
-=NN2D
+iQIzBAEBCgAdFiEE9NqAHc9rdpsbrEtZhjWhfpyM4KYFAmsknpEACgkQhjWhfpyM
+4KaWNRAAy+uGUbWR/aRDyS48zQA/8A5+9dF8wulUZs7IXqcCyI5QtV/kpD3J29Ar
+Bxc9pXOXvTANIfBxGz7kz1ZkfZ1q8CZLXCJMh1RDCNuwAY2px2u8t4BUprEHub4H
+XuvKTCUmCcG8MLuZvIl4WeqEsSs+OWtSXThp5s9xqNi5yEaYfJ6eNmcQzOJu6EG/
+eKO293ofN34/krzDqFnwg3m82o2hFsNLTAWMhWr508cCG5XSVyZYLxRcfQCHhFKM
+QzoPhf4R7MGeDsqhNfZ/ZMb/LdhZb+uMoad6sOaNPUgqjRBv2jD3X/2MohDUREzD
+EiYxwaZ40O9+L9kWSJqn6Rd8zq9pRpGAvH/2rLslCWVfuPYMmyTqsd70ylpvdEYQ
+lKeC51WVzcY97zObqkDYPNArbAACnqpzC6rvCdpkA8Q6cCUrJZlbcDseUDBhTUbH
+VnZjXY5Zzmzs0KkUqgluoYbQk3WPcA5Hcv6jJKJMtoU+Lkw8jsFXqck9RETMT+Ao
+28IwTZ+I1MQApsWxwTkl/+MX+moofvRsLSsrVvnLbd5XruOZBsNK+KdeVPa0I60J
+ZmLghJgfMpoGgGsaEe063gopsmCZjCC/Udnp0fK9dHLgdK1rAk6xYZaIXzbSeHhW
+JxHweOpG56wSuz7inHGB3Fwmv5m0yY8jzn+PCD4YlXMS2huM2po=
+=eqd3
 -----END PGP SIGNATURE-----
