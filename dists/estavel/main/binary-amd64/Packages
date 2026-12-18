@@ -1,0 +1,39 @@
+Package: belisco
+Architecture: amd64
+Version: 0.3.2
+Priority: optional
+Maintainer: fos
+Installed-Size: 9007
+Provides: notas-fos
+Depends: libayatana-appindicator3-1, libwebkit2gtk-4.1-0, libgtk-3-0
+Conflicts: notas-fos
+Replaces: notas-fos
+Filename: pool/main/Belisco_0.3.2_amd64.deb
+Size: 3271582
+MD5sum: 50a5ce2b74bfa103c89f9cf93576dd67
+SHA1: efb4a7311795aea460bfc879c549c3ed2f599247
+SHA256: 3ff05a848dfff5473e15bbc8b4237a2d4a51cec57d75547fd30848df24955f7b
+SHA512: 415d32cbd955275b15ec3a5ee54af01f7f7bf54639c22a9b390314325e05a1a5c7c61b0abe980f523731b5130521323869520df5d3e140c4ab97183748ef4efd
+Description: Notas e listas que você divide com quem quiser
+ Belisco: notas e listas rápidas, sincronizadas no seu Google Drive, que você pode editar junto com outra pessoa.
+
+Package: framboesa-os
+Architecture: all
+Version: 1.45
+Priority: optional
+Section: admin
+Maintainer: Framboesa OS <atualizacoes@framboesa-os>
+Depends: bash, curl, systemd, libnotify-bin, psmisc
+Recommends: belisco
+Filename: pool/main/framboesa-os_1.45_all.deb
+Size: 8541428
+MD5sum: 4a0e0ccdd038ea0180b1f7e0ea18ea2d
+SHA1: e53cd70e36f150bb65d8d94b5e9e437fc4128b54
+SHA256: 49de772175ce9991c99948448b85d80de319546e723aaa7c3e24734ed8ae5eba
+SHA512: 34606c15c8e65ad0115f541b83899e6faf2aa16d00dc9c24812507d90cf02c6b5190b7be45b8d3e2c888b33febcd14e06d3ac63f648f1bb8d10c3fed389c59fd
+Homepage: https://Pereirucho.github.io/framboesa-os-apt
+Description: Framboesa OS - sistema e atualizacoes
+ Visual, ferramentas e ajustes da Framboesa OS sobre o Linux Mint Xfce.
+ Ao atualizar este pacote, a versao nova do sistema e aplicada em segundo
+ plano, sem apagar arquivos pessoais.
+
