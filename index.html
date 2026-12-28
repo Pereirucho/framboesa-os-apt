@@ -40,7 +40,7 @@ nav a.cta{background:var(--fram);color:#fff;font-weight:600}
 </style>
 <header><div class="w">
   <a class="logo" href="#inicio" aria-label="Framboesa OS, início"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128"><rect width="128" height="128" rx="30" fill="#0F2F22"/><defs><mask id="fib1" maskUnits="userSpaceOnUse" x="-200" y="-200" width="800" height="800"><rect x="-200" y="-200" width="800" height="800" fill="#fff"/><circle cx="101.8" cy="64.3" r="18.1" fill="#000"/><circle cx="98.0" cy="89.0" r="11.4" fill="#000"/><circle cx="94.2" cy="43.4" r="11.4" fill="#000"/></mask></defs><g mask="url(#fib1)"><circle cx="42.4" cy="45.3" r="9.3" fill="#B81530"/><circle cx="39.6" cy="42.1" r="2.2" fill="#fff" fill-opacity=".55"/><circle cx="60.0" cy="45.3" r="9.3" fill="#D7263D"/><circle cx="57.1" cy="42.1" r="2.2" fill="#fff" fill-opacity=".55"/><circle cx="77.6" cy="45.3" r="9.3" fill="#D7263D"/><circle cx="74.7" cy="42.1" r="2.2" fill="#fff" fill-opacity=".55"/><circle cx="33.6" cy="61.4" r="9.3" fill="#B81530"/><circle cx="30.8" cy="58.2" r="2.2" fill="#fff" fill-opacity=".55"/><circle cx="51.2" cy="61.4" r="9.3" fill="#B81530"/><circle cx="48.4" cy="58.2" r="2.2" fill="#fff" fill-opacity=".55"/><circle cx="68.8" cy="61.4" r="9.3" fill="#B81530"/><circle cx="65.9" cy="58.2" r="2.2" fill="#fff" fill-opacity=".55"/><circle cx="86.4" cy="61.4" r="9.3" fill="#F25C6E"/><circle cx="83.5" cy="58.2" r="2.2" fill="#fff" fill-opacity=".55"/><circle cx="33.6" cy="77.6" r="9.3" fill="#B81530"/><circle cx="30.8" cy="74.4" r="2.2" fill="#fff" fill-opacity=".55"/><circle cx="51.2" cy="77.6" r="9.3" fill="#F25C6E"/><circle cx="48.4" cy="74.4" r="2.2" fill="#fff" fill-opacity=".55"/><circle cx="68.8" cy="77.6" r="9.3" fill="#B81530"/><circle cx="65.9" cy="74.4" r="2.2" fill="#fff" fill-opacity=".55"/><circle cx="86.4" cy="77.6" r="9.3" fill="#F25C6E"/><circle cx="83.5" cy="74.4" r="2.2" fill="#fff" fill-opacity=".55"/><circle cx="42.4" cy="93.8" r="9.3" fill="#B81530"/><circle cx="39.6" cy="90.5" r="2.2" fill="#fff" fill-opacity=".55"/><circle cx="60.0" cy="93.8" r="9.3" fill="#F25C6E"/><circle cx="57.1" cy="90.5" r="2.2" fill="#fff" fill-opacity=".55"/><circle cx="77.6" cy="93.8" r="9.3" fill="#B81530"/><circle cx="74.7" cy="90.5" r="2.2" fill="#fff" fill-opacity=".55"/><circle cx="51.2" cy="108.9" r="9.3" fill="#D7263D"/><circle cx="48.4" cy="105.7" r="2.2" fill="#fff" fill-opacity=".55"/><circle cx="68.8" cy="108.9" r="9.3" fill="#D7263D"/><circle cx="65.9" cy="105.7" r="2.2" fill="#fff" fill-opacity=".55"/></g><path transform="translate(60 41.5) rotate(-60) scale(0.95)" d="M0 0 C 10 -7.699999999999999, 6.0 -18.7, 0 -22 C -6.0 -18.7, -10 -7.699999999999999, 0 0 Z" fill="#5FA36A"/><path transform="translate(60 41.5) rotate(60) scale(0.95)" d="M0 0 C 10 -7.699999999999999, 6.0 -18.7, 0 -22 C -6.0 -18.7, -10 -7.699999999999999, 0 0 Z" fill="#5FA36A"/><path transform="translate(60 41.5) rotate(0) scale(0.95)" d="M0 0 C 11 -9.1, 6.6 -22.099999999999998, 0 -26 C -6.6 -22.099999999999998, -11 -9.1, 0 0 Z" fill="#5FA36A"/><rect x="57.91" y="9.200000000000003" width="4.18" height="11.399999999999999" rx="2.09" fill="#5FA36A"/></svg><span>Framboesa <b>OS</b></span></a>
-  <nav><a href="#recursos">O que vem</a><a href="#belisco">Belisco</a><a href="#instalar">Como instalar</a><a href="#duvidas">Dúvidas</a><a class="cta" href="#baixar">Baixar</a></nav>
+  <nav><a href="#recursos">O que vem</a><a href="#belisco">Belisco</a><a href="#instalar">Como instalar</a><a href="computadores.html">Computadores</a><a href="#duvidas">Dúvidas</a><a class="cta" href="#baixar">Baixar</a></nav>
 </div></header>
 
 <style>
@@ -154,6 +154,7 @@ nav a.cta{background:var(--fram);color:#fff;font-weight:600}
     <div>
       <h3>O que o computador precisa ter</h3>
       <ul class="req" id="req"></ul>
+      <p class="note"><a href="computadores.html">Veja os computadores já testados</a></p>
       <p class="note">Já usa a Framboesa OS? As versões novas chegam pela Central de Atualizações. Se o seu computador ainda não recebe, baixe e rode <a href="ativar.sh">ativar.sh</a> uma vez.</p>
     </div>
   </div>
@@ -201,7 +202,7 @@ const feats=[
  ['Conversa com o celular','Passe fotos e arquivos para o celular pela rede Wi-Fi com o LocalSend, sem cabo e sem internet.'],
  ['Os apps do dia a dia','Escritório, e-mail, vídeo e o Belisco já instalados. Telegram, Spotify, GIMP e outros a um clique em Mais aplicativos.']];
 $('feats').innerHTML=feats.map(([t,d])=>`<div class="feat"><h3>${t}</h3><p>${d}</p></div>`).join('');
-const req=[['Processador','64 bits, Intel ou AMD'],['Memória','2 GB no mínimo, 4 GB recomendado'],['Disco','30 GB livres'],['Pendrive','8 GB ou mais'],['Macs','Intel de 2012 a 2017; sem chip T2 nem Apple M']];
+const req=[['Processador','64 bits, Intel ou AMD'],['Memória','2 GB no mínimo, 4 GB recomendado'],['Disco','30 GB livres'],['Pendrive','8 GB ou mais'],['Macs','Intel de 2012 a 2017 devem funcionar; sem chip T2 nem Apple M']];
 $('req').innerHTML=req.map(([a,b])=>`<li><b>${a}</b><span>${b}</span></li>`).join('');
 const passos=[
  ['Baixe o Linux Mint Xfce','No <a href="https://linuxmint.com/download.php">site do Linux Mint</a>, baixe a edição <b>Xfce</b> da versão 22 (a 22.3 ou mais nova da série 22). É um arquivo ISO de cerca de 3 GB.'],
@@ -214,7 +215,7 @@ $('passos').innerHTML=passos.map(([t,d])=>`<li><h3>${t}</h3><div class="d">${d}<
 const faq=[
  ['É grátis mesmo?','Sim. A Framboesa OS e o Belisco são grátis, sem anúncios e sem coleta de dados.'],
  ['Vou perder meus arquivos?','Se escolher apagar o disco, sim: faça uma cópia antes. Se escolher instalar ao lado do Windows, os dois continuam no computador e você escolhe qual usar ao ligar.'],
- ['Funciona no meu Mac antigo?','Macs com processador Intel de 2012 a 2017 funcionam, inclusive Wi-Fi e câmera do MacBook Air, que vêm prontos no pendrive. Macs com chip T2 (2018 a 2020) ou chip Apple (M1 em diante) não são suportados.'],
+ ['Funciona no meu Mac antigo?','Macs com processador Intel de 2012 a 2017 devem funcionar. O MacBook Pro de 2012 e o MacBook Air de 2013 já foram testados: veja <a href="computadores.html">Computadores que funcionam</a>. Macs com chip T2 (2018 a 2020) ou chip Apple (M1 em diante) não são suportados.'],
  ['Dá para jogar?','Jogos leves rodam em qualquer computador. Em máquinas com placa de vídeo, a Steam roda boa parte dos jogos de Windows. O Modo Jogos prepara tudo com um clique: Steam, Heroic (Epic, GOG e Amazon), drivers e ajustes de desempenho. Jogos com antitrapaça como Valorant não funcionam no Linux.'],
  ['E se eu não gostar?','Basta reinstalar o Windows ou o sistema que você tinha. Se instalou lado a lado, nada muda no Windows.'],
  ['Preciso saber usar o Linux?','Não. Tudo tem janela e botão. O terminal só aparece uma vez, para colar o comando de instalação.'],
