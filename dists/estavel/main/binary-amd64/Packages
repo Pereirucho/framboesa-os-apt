@@ -38,26 +38,6 @@ Description: Notas e listas que você divide com quem quiser
 
 Package: framboesa-os
 Architecture: all
-Version: 1.56
-Priority: optional
-Section: admin
-Maintainer: Framboesa OS <atualizacoes@framboesa-os>
-Depends: bash, curl, systemd, libnotify-bin, psmisc
-Recommends: belisco
-Filename: pool/main/framboesa-os_1.56_all.deb
-Size: 9332146
-MD5sum: 5f3ec9ba9ced6e5ecbe8b27fbb3bbb25
-SHA1: 7ddcb5cb39eb92ef448db36417a5f35baec8a4ee
-SHA256: 2a8d912f51162b42a6cf1dcce313e42e255b61b315075844c58617d7e5170d34
-SHA512: 8e7da43ca685cabe9c2d1fa28028ca15c0dc76705d9a61c55a8d184a1dce2609061526c86a9464618708da4123ce88714f00ddf11245ceca593e6ba7d311baf5
-Homepage: https://Pereirucho.github.io/framboesa-os-apt
-Description: Framboesa OS - sistema e atualizacoes
- Visual, ferramentas e ajustes da Framboesa OS sobre o Linux Mint Xfce.
- Ao atualizar este pacote, a versao nova do sistema e aplicada em segundo
- plano, sem apagar arquivos pessoais.
-
-Package: framboesa-os
-Architecture: all
 Version: 1.57
 Priority: optional
 Section: admin
@@ -90,6 +70,26 @@ MD5sum: 4ea44497c19d012edabb536727f5607a
 SHA1: cb0d498cb5b2ef5872af26e85c0e6665b0af2f6c
 SHA256: 74e49d93f9bb3db3d3f5375e043b275783ad4b20212253c06da031dd2c1a2f9c
 SHA512: 82f353b1ae75493401aec9392ac00f345a2abf122f357704ba2328c23c70f67f62b1b39c38c1fc39961f8d709c0f95a300584339f004fd0a2635dd46374b6243
+Homepage: https://Pereirucho.github.io/framboesa-os-apt
+Description: Framboesa OS - sistema e atualizacoes
+ Visual, ferramentas e ajustes da Framboesa OS sobre o Linux Mint Xfce.
+ Ao atualizar este pacote, a versao nova do sistema e aplicada em segundo
+ plano, sem apagar arquivos pessoais.
+
+Package: framboesa-os
+Architecture: all
+Version: 1.61
+Priority: optional
+Section: admin
+Maintainer: Framboesa OS <atualizacoes@framboesa-os>
+Depends: bash, curl, systemd, libnotify-bin, psmisc
+Recommends: belisco
+Filename: pool/main/framboesa-os_1.61_all.deb
+Size: 9311394
+MD5sum: f8632731987bb89872aabf99b3225637
+SHA1: 308300ad4d80c032a0059d729ce84fcb1d0fd739
+SHA256: 850031e1ea982781ec9c5419cfd0d2521c0c4f9ad4c004947748d144a603aa7c
+SHA512: 0d0dfdace038fa6b317a048c6269c90bcc5ad284df0a395f959fd8c4695ca103936be67e3f2b689d866485b7ab0972a775fd6596299febf708c0b6dc82c723f1
 Homepage: https://Pereirucho.github.io/framboesa-os-apt
 Description: Framboesa OS - sistema e atualizacoes
  Visual, ferramentas e ajustes da Framboesa OS sobre o Linux Mint Xfce.
